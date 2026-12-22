@@ -123,52 +123,6 @@
 	// Background.
 		$wrapper._parallax(0.925);
 
-	// Resume Modal.
-		var $resumeModal = $('#resume-modal'),
-			$resumeLink = $('#resume-link'),
-			$resumeClose = $('.resume-modal-close');
-
-		if ($resumeModal.length > 0) {
-
-			// Open modal on link click (prevents direct navigation).
-			$resumeLink.on('click', function(e) {
-
-				e.preventDefault();
-				$resumeModal.addClass('is-visible');
-				$body.addClass('is-modal-visible');
-
-			});
-
-			// Close modal on close button click.
-			$resumeClose.on('click', function() {
-
-				$resumeModal.removeClass('is-visible');
-				$body.removeClass('is-modal-visible');
-
-			});
-
-			// Close modal on overlay click.
-			$resumeModal.on('click', function(e) {
-
-				if (e.target === $resumeModal[0]) {
-					$resumeModal.removeClass('is-visible');
-					$body.removeClass('is-modal-visible');
-				}
-
-			});
-
-			// Close modal on Escape key.
-			$window.on('keydown', function(e) {
-
-				if (e.key === 'Escape' && $resumeModal.hasClass('is-visible')) {
-					$resumeModal.removeClass('is-visible');
-					$body.removeClass('is-modal-visible');
-				}
-
-			});
-
-		}
-
 	// Nav Panel.
 
 		// Toggle.
